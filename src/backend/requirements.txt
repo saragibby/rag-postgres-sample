@@ -310,7 +310,7 @@ starlette==0.47.2
     # via
     #   fastapi
     #   mcp
-tiktoken==0.9.0
+tiktoken==0.12.0
     # via opentelemetry-instrumentation-openai
 tqdm==4.67.1
     # via openai
